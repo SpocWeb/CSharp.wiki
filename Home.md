@@ -1,6 +1,6 @@
 # CSharp
 This Repo is intended to publish small to medium-sized C# Samples and Gists. 
-GitHub Wikis can only be edited interactively, [not via Pull-Requests](https://github.com/gollum/gollum/issues/265). 
+GitHub Wikis are stored in a separate Git Repo but can only be committed or edited interactively, [not via Pull-Requests](https://github.com/gollum/gollum/issues/265). This Wiki is available via: https://github.com/SpocWeb/CSharp.wiki.git 
 
 These Samples typically demonstrate a particular Coding- and Architecture Style that has evolved and is still changing according to the availability of new Languages and Idioms. One Example is the Java practice of writing Methods in small and Classes in capital Letters. 
 This aligns with the german Habit of capitalizing Nouns, which takes slightly more time to type, but as we know by now (although very late), Code and Text are much more often read than written. Unfortunately the universally endorsed Microsoft C# Conventions force writing Methods with Capital Letters.
